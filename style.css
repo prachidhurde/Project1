@@ -1,0 +1,556 @@
+/* index:*/
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #edf0f3;
+    color: #0e0d0d;
+}
+
+#menubar {
+    color: #000;
+}
+
+ul li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #0066cc;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button {
+    padding: 10px 18px;
+    background: #0066cc;
+    border: none;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: #004c9e;
+}
+
+/*TOP NAVIGATION (How to buy, Partners, etc.)*/
+#content nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 22px;
+    padding: 10px 40px;
+    background-color: lightblue;
+}
+
+#content nav ul li a {
+    color: #000;
+    font-size: 14px;
+}
+
+/*MAIN NAV WITH LOGO*/
+#container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+#navbar ul {
+    display: flex;
+    gap: 30px;
+}
+
+#navbar ul li a {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+/*ERO SECTION (Banner) */
+header section:nth-of-type(2) {
+    display: flex;
+    padding: 40px;
+    align-items: center;
+    gap: 40px;
+}
+
+header section:nth-of-type(2) h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header section:nth-of-type(2) p {
+    width: 400px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/*ICON NAVIGATION (Download, Certifications, ...)*/
+.icon {
+    display: flex;
+    justify-content: space-around;
+    background: #fafafa;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+.icon div a {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/*PRODUCT SECTION*/
+.Product {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.Product .child_product img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.Product .child_product h3 {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.Product .child_product p {
+    margin: 10px 0;
+    color: #444;
+}
+
+/*TOOLS SECTION */
+.Tools {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.Tools img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.Tools h3 {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/*SERVERS (Browse by technology)*/
+.Servers {
+    padding: 50px 40px;
+}
+
+.Servers h1 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.grid-box {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.child_Servers {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.child_Servers img {
+    width: 60px;
+    height: 60px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.blue-btn {
+    background: #0057b8;
+    color: #fff;
+    padding: 10px 18px;
+}
+
+/*INFO SECTION */
+#info {
+    padding: 40px;
+    background: #fafafa;
+}
+
+#info h1 {
+    margin-bottom: 20px;
+}
+
+#info div {
+    margin-bottom: 20px;
+}
+
+/* DASH SECTION*/
+#dash {
+    padding: 40px;
+    background: #f0f4f8;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+#dash .cdash {
+    width: 50%;
+}
+
+#dash h1 {
+    font-size: 28px;
+}
+
+/* FOOTER */
+.site-footer {
+    background: #f9fafb;
+    border-top: 1px solid #e6e9ee;
+    padding: 40px 0 20px;
+    margin-top: 40px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.footer-col h4 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col a {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.footer-col a:hover {
+    color: #0b66c2;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 15px;
+    color: #6b7280;
+    border-top: 1px solid #e6e9ee;
+    font-size: 14px;
+}
+
+/*RESPONSIVE*/
+@media (max-width: 900px) {
+    .Product {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .Tools {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-box {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    #container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .Product,
+    .Tools {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .grid-box {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*  */
+/* Parent container */
+#parent,
+#Sparent {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 40px;
+    background: #f5f5f5;
+}
+
+/* Each card */
+#parent div,
+#Sparent div {
+    width: 32%;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+/* Hover effect */
+#parent div:hover,
+#Sparent div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Card image */
+#parent img,
+#Sparent img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Header text */
+#parent h2,
+#Sparent h3 {
+    font-size: 20px;
+    margin-top: 15px;
+    color: #000;
+}
+
+/* Description text */
+#parent p,
+#Sparent S {
+    font-size: 15px;
+    color: #444;
+    margin: 10px 0 15px 0;
+}
+
+/* Link styling */
+#parent li,
+#Sparent li {
+    list-style: none;
+}
+
+#parent a,
+#Sparent a {
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#parent a:hover,
+#Sparent a:hover {
+    text-decoration: underline;
+}
+
+/* Support */
+/* Main container */
+.Suparent {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 30px 50px;
+    flex-wrap: wrap;
+}
+
+/* Each card */
+.Suparent div {
+    width: 30%;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.Suparent div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Images */
+.Suparent img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Headings */
+.Suparent h4 {
+    font-size: 20px;
+    margin: 15px 0 8px;
+    color: #003366;
+}
+
+/* Paragraphs */
+.Suparent p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+/* List remove default */
+.Suparent li {
+    list-style: none;
+    margin-top: 10px;
+}
+
+/* Links */
+.Suparent a {
+    color: #0078d7;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.Suparent a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+    .Suparent div {
+        width: 48%;
+    }
+
+    #menubar {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .Suparent div {
+        width: 100%;
+    }
+
+    #navbar {
+        display: none
+    }
+}
+
+/* Learn */
+/* Main parent container */
+#Lparent {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 40px 50px;
+    flex-wrap: wrap;
+}
+
+/* Each card box */
+#Lparent div {
+    width: 30%;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+#Lparent div:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
+/* Images */
+#Lparent img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Headings */
+#Lparent h4 {
+    font-size: 20px;
+    margin: 15px 0 8px;
+    color: #003366;
+    font-weight: 700;
+}
+
+/* Paragraph text */
+#Lparent p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #444;
+}
+
+/* Remove list bullets */
+#Lparent li {
+    list-style: none;
+    margin-top: 12px;
+}
+
+/* Links */
+#Lparent a {
+    color: #0078d7;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#Lparent a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    #Lparent div {
+        width: 48%;
+    }
+}
+
+@media (max-width: 600px) {
+    #Lparent div {
+        width: 100%;
+    }
+}
+
+/* ------------------------------------------ */
